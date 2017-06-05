@@ -21,7 +21,7 @@ Scriptabuild lets you use any kind of scripting you like to script your build pr
 
         (I know many tools offer to copy a configuration when starting a new project, but this can often only be done at project startup. Make a complex build process change over multiple projects becomes __very hard__. Copying a larges piece of text from a script, or even an entire file would be easier.)
 
-3. CI tools that are tied to run on a server makes it harder to improve, fix or debug our build process, since we need to run the process at a server. When doing so, we will often interfere with the workflow of other developers doing their job of developing and checking in code.
+3. CI tools that are tied to run on a server makes it harder to improve, fix or debug our build process, since we need to run the process at a server. When doing so, we may interfere with the workflow of other developers doing their job of developing and checking in code.
 
     With scripts each developer is able to run the scripts locally, both for testing that the scripts are working, but perhaps also to verify that they won't break the build process when checking in code.
 
